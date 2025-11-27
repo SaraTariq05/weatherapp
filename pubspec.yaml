@@ -32,3 +32,6 @@ flutter:
     - assets/icons/snow.png
     - assets/icons/storm.png
     - assets/icons/mist.png
+
+    # Main page image
+    - assets/images/weather_icon.png

@@ -3,7 +3,7 @@ import 'package:http/http.dart' as http;
 import '../models/weather.dart';
 
 class ApiService {
-  static const String apiKey = "93e3e644aacd40f2bdd40735252111"; // <<< REPLACE WITH YOUR WEATHERAPI KEY
+  static const String apiKey = "YOUR KEY HERE"; // <<< REPLACE WITH YOUR WEATHERAPI KEY
   static const String baseUrl = "http://api.weatherapi.com/v1";
 
   static Future<Map<String, dynamic>> fetchWeather(String city) async {
